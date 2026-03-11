@@ -1,0 +1,5 @@
+Trigram: ('Data', 'science', 'is'), Probability: 0.4286
+Trigram: ('science', 'is', 'growing'), Probability: 0.2857
+Trigram: ('science', 'is', 'useful'), Probability: 0.2857
+Trigram: ('AI', 'technology', 'is'), Probability: 0.3333
+Trigram: ('technology', 'is', 'growing'), Probability: 0.3333
